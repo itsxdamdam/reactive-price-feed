@@ -1,0 +1,33 @@
+{
+  "name": "reactive-price-feed",
+  "version": "1.0.0",
+  "description": "Cross-chain Chainlink price feed mirror using signed messages",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts",
+    "watch": "ts-node scripts/submitOriginMessage.ts",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "chainlink",
+    "price-feed",
+    "cross-chain",
+    "oracle"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.11.0",
+    "hardhat": "^2.19.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  }
+}
+
